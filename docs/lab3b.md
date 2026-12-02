@@ -1,0 +1,3 @@
+﻿Commit de déploiement : d31533e918f19404a04c90985645f51938fad73c
+Run Airflow réussi : manual__lab3b_validation_20261202_120021
+Commit de rollback : bada0a8f85282712b514fa7b1cce80c8d11853ad
